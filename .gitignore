@@ -1,0 +1,21 @@
+# Unreal Engine の不要なファイルを除外する設定
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Auto-BackedUp/
+CleanSource/
+
+# 独自のセーブデータや設定
+**/Config/Intermediate/
+/*_BuiltData.uasset
+
+# 個人設定ファイル
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
